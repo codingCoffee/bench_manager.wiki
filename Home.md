@@ -1,6 +1,7 @@
 Welcome to the bench_manager wiki!
 
 # Bench Manager
+<img src="https://raw.githubusercontent.com/wiki/codingCoffee/bench_manager/images/fa-gamepad.svg?sanitize=true" width="250">
 
 Bench Manager is a graphical user interface to emulate the functionalities of Frappé Bench. Like the command line utility it helps you install apps, manage multiple sites, update apps and much more.
 
@@ -47,19 +48,19 @@ There are 5 main doctypes associated with this app.
 
 | Want to edit common site config? We have it covered!         |
 | :----------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/bench_settings-overview.gif) |
+| [[images/bench_settings-overview.gif]] |
 
 | Create a new site? With ERPNext on it? No problem!           |
 | :----------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/bench_settings-new_site.gif) |
+| [[images/bench_settings-new_site.gif]] |
 
 | Sync all your sites, apps and backups. Simple as that!   |
 | :------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/bench_settings-sync.gif) |
+| [[images/bench_settings-sync.gif]] |
 
 | Bench Update? Click! Done.                                 |
 | :--------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/bench_settings-update.gif) |
+| [[images/bench_settings-update.gif]] |
 
 ### 2. Site
 
@@ -79,27 +80,27 @@ There are 5 main doctypes associated with this app.
 
 | Want to delete a site? :(                           |
 | :-------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-drop_site.gif) |
+| [[images/site-drop_site.gif]] |
 
 | Install app on site                                   |
 | :---------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-install_app.gif) |
+| [[images/site-install_app.gif]] |
 
 | Uninstall app from site                                 |
 | :-----------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-uninstall_app.gif) |
+| [[images/site-uninstall_app.gif]] |
 
 | Backup a site                                    |
 | :----------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-backup.gif) |
+| [[images/site-backup.gif]] |
 
 | Migrate a site                                    |
 | :-----------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-migrate.gif) |
+| [[images/site-migrate.gif]] |
 
 | Reinstall a site                                    |
 | :-------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site-reinstall.gif) |
+| [[images/site-reinstall.gif]] |
 
 ### 3. Site Backup
 
@@ -110,7 +111,7 @@ There are 5 main doctypes associated with this app.
 
 | Want to restore a backup? on a new site or maybe on an existing one? Both scenarios covered! |
 | :------------------------------------------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/site_backup-restore.gif)                                      |
+| [[images/site_backup-restore.gif]]                                      |
 
 ### 4. Bench Manager Command
 
@@ -122,7 +123,7 @@ There are 5 main doctypes associated with this app.
 
 | Track all your executed commands                                    |
 | :-----------------------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/bench_manager_command-overview.gif) |
+| [[images/bench_manager_command-overview.gif]] |
 
 ### 5. App
 
@@ -130,23 +131,23 @@ There are 5 main doctypes associated with this app.
 
 | App Git Init                                  |
 | :-------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/app-init.gif) |
+| [[images/app-init.gif]] |
 
 | App Git Fetch                                  |
 | :--------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/app-fetch.gif) |
+| [[images/app-fetch.gif]] |
 
 | Create Git Branch                                   |
 | :-------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/app-new_branch.gif) |
+| [[images/app-new_branch.gif]] |
 
 | Switch Git Branch                                      |
 | :----------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/app-switch_branch.gif) |
+| [[images/app-switch_branch.gif]] |
 
 | Delete Git Branch                                      |
 | :----------------------------------------------------: |
-| ![](https://raw.githubusercontent.com/frappe/bench_manager/develop/bench_manager/public/images/app-delete_branch.gif) |
+| [[images/app-delete_branch.gif]] |
 
 #### License
 
